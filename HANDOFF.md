@@ -90,29 +90,34 @@ A US Black Friday ad for a protein powder ("Muscle Defense" by ApexLabs), 56s. A
 
 ## 7. Compliance rules (bake into every script, caption and overlay)
 
-Owner's decision (2026-12-11): **stick to the safe-wording approach below.** Not legal advice.
+Not legal advice.
 
 Why: Formula No. 1 is a botanical oil **without** OTC external-analgesic drug status / Drug Facts panel. In the US, claiming it relieves pain or
 treats conditions can make it an unapproved drug (FDA) and an unsubstantiated health claim (FTC), and AppLovin/Meta can reject ads or ban the account.
 
+**Approach (owner's decision, 2026-12-11): pain-forward but honest.** The owner accepts the higher platform risk of this approach.
+
 **Allowed framing (use these):**
-- "A botanical massage oil for sore, tired muscles after a busy day"
-- "Comforting warmth you can feel in minutes, without the menthol burn"
-- "Massage it into stiff, achy spots: back, knees, shoulders, hands"
-- "Light natural scent, absorbs fast, no greasy residue"
+- **Lead with the pain problem, bluntly** (describes the viewer, not a product claim): "Back so stiff you dread getting out of bed?",
+  "Knees aching by lunchtime?", "Hands too sore to open a jar?"
+- **Real, documented customer reviews in their own words**, with permission, shown as quotes or text on screen with name + "Verified customer"
+  and an on-screen **"Individual experiences vary"**. E.g. "I felt it in under 15 minutes." Karen R. Never voiced by an AI avatar posing as the customer.
+- **Strong comfort and sensory language:** "soothing", "comforting warmth that sinks into achy muscles", "massage it right where it aches",
+  "feel it working in minutes", "without the menthol burn", "absorbs fast, no greasy residue", "light natural scent"
 - "Cannabis-free. No CBD, no THC. Made in Chicago."
 - "Rated 4.8 by 6,000+ customers" (owner confirms real and documented)
-- "Try it for 30 days or your money back" (note: return required)
-- Lifestyle outcomes framed softly: "for the days you want to keep up in the garden / on the course / with the grandkids"
+- "Try it for 30 days or your money back" (note: return required); "$59 → $44"; free US shipping
+- Lifestyle outcomes: "for the days you want to keep up in the garden / on the course / with the grandkids"
 
-**Never say or show:**
-- "pain relief", "relieves/treats/cures pain", "works at the source", "anti-inflammatory", "heals"
-- Any condition or disease: arthritis, neuropathy, fibromyalgia, sciatica, injury
-- "no side effects", "safe with medications", "non-addictive" vs drugs, "replace your painkillers", opioid/NSAID comparisons
-- "FDA-approved ingredients" (GRAS ≠ FDA approval for pain), "clinically proven", "doctor recommended", research citations as proof
-- "94% reported relief" or other relief statistics; "miracle", "liquid gold"-style hype implying efficacy
-- Reviews claiming pain cures or quitting medication; any invented testimonial. **AI avatars are presenters, never customers.**
+**Never say or show (hard limits, regardless of risk appetite):**
+- **Cure claims:** "cures/fixes/eliminates pain", "pain gone for good", "fixes arthritis", "heals"
+- **Disease treatment claims:** treating arthritis, neuropathy, fibromyalgia, sciatica or injuries
+- **Medication advice:** "replace/throw away your painkillers", "safe with any medication", opioid/NSAID comparisons
+- **False or unsupported proof:** "no side effects", "FDA-approved ingredients" (GRAS ≠ FDA approval), "clinically proven", "doctor recommended",
+  research citations as proof, "94% reported relief"-style statistics, "miracle"
+- Reviews claiming cures or quitting medication; any invented or AI-voiced testimonial. **AI avatars are presenters, never customers.**
 - AI scenes implying false facts (sold-out stamps, etc.); AI-rendered text (all text added in post)
+- Grey zone, use sparingly and expect some rejections: the bare phrase "pain relief" as a product claim
 
 Also: ad platforms review the **landing page** too. Several site claims (homepage, science page, FAQ) conflict with the list above;
 consider aligning the site, or the ads may be rejected even when the ad itself is clean.
@@ -197,7 +202,7 @@ and the chosen storage host. Each is a one-time approval card. Never paste keys 
 - Social proof: 4.8 rating, 6,000+ customers (owner confirms real and documented)
 - Audience: adults 55+ with everyday stiffness and achy muscles (gardening, golf, walking, grandkids); secondary: adult children buying for parents; active adults post-workout
 - Photos: owner will supply original high-res product photos
-- Claims: **safe-wording list only** (section 7)
+- Claims: **pain-forward but honest** approach (section 7)
 
 ## 14. Open questions
 
