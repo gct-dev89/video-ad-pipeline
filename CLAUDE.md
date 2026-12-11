@@ -15,6 +15,10 @@
 - Done: **Google Drive connector connected** (2026-12-11).
 - Done: Drive `UGC` folder catalogued (photos, UGC videos, AI images, ~4 GB). **Owner decided NOT to use the real UGC videos: all video is AI-generated.**
   Product photos can be used as AI start images (connector downloads only files ≤10 MB).
-- **Next step: connect ElevenLabs** (custom connector `https://api.elevenlabs.io/v1/mcp`), then verify its image/video/lip-sync models,
-  start-image support, clip download, credit costs and plan limits (HANDOFF.md section 10 step 1). Higgsfield is the fallback.
-- Then: the **pilot** (HANDOFF.md section 10). Never create avatars resembling real people or the UGC creators.
+- Done: **ElevenLabs MCP connected** (Creator plan). Host `elevenlabsusercontent.com` added to the environment (clip downloads need the full signed `master_url`).
+- Done: **first test ad** `still50_skeptic_hook01_video_pack1_v1` from Drive brief `2026-W51-the-skeptic` (54.8s, 9:16). ElevenLabs flow `T7Squs3q1EtJRr9KGBzq`.
+  Assembly: `pipeline/assemble.py` (FFmpeg + Pillow captions/badges), recipe in `pipeline/`. Spent ~19k credits.
+- **Real costs (measured):** Kling 2.5 Turbo 5s 9:16 = 1,060-2,121 credits/clip; Nano Banana 2 image = 203-406; TTS eleven_v4 = 16-111/line.
+  Seedance 2.5 ~14k/clip (too expensive). At these prices, volume needs a reusable clip library + mix-and-match hooks.
+- Pending review: Migle (creative) and Ben (claim "lasted all day"; brief's "The pain is gone" was deliberately left out). No music yet. Only the 65-70 couple made.
+- Next: hook02-04 for W51 reusing body clips V02-V11, then the **pilot** (HANDOFF.md section 10). Never create avatars resembling real people or the UGC creators.
