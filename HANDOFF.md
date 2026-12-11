@@ -1,14 +1,15 @@
 # Video Ad Pipeline — Handoff
 
 Everything agreed so far, so a new Claude session can pick up where we left off.
-Last updated: 2026-12-11. Companion file: `BRIEF_TEMPLATE.md` (weekly creative brief).
+Last updated: 2026-12-11 (product switched to Formula No. 1). Companion file: `BRIEF_TEMPLATE.md` (weekly creative brief).
 
 ---
 
 ## 1. The goal
 
-Produce **50 video ads per week** (can scale to 100) for **AppLovin**, advertising a **protein powder drink for people over 60**
-(supports muscle strength as you age), without a creative team.
+Produce **50 video ads per week** (can scale to 100) for **AppLovin**, advertising **Formula No. 1 by Botanical Synthesis**
+(the owner's own brand): a botanical massage oil for sore, tired muscles and stiff joints, aimed mainly at **adults 55+**.
+Product changed on 2026-12-11 from a protein drink. Ignore any leftover protein references.
 
 - **Run by chat.** Each week someone opens a Claude session and says e.g. "Create this week's ads from briefs/2026-W51.md".
   Claude writes scripts, generates clips, assembles videos and delivers them. Two human approvals: scripts, then samples.
@@ -35,7 +36,7 @@ Produce **50 video ads per week** (can scale to 100) for **AppLovin**, advertisi
 
 ## 3. Reference ad: breakdown of the example the owner likes
 
-A US Black Friday ad for a protein powder ("Muscle Defense" by ApexLabs), 56s.
+A US Black Friday ad for a protein powder ("Muscle Defense" by ApexLabs), 56s. A different product category, but the **structure and style** carry over.
 **Use it for structure and style only. Don't copy its wording, footage or brand.**
 
 | Time | Section | What is said (paraphrased) | On screen |
@@ -59,7 +60,7 @@ A US Black Friday ad for a protein powder ("Muscle Defense" by ApexLabs), 56s.
 
 | Part | Length | Content |
 |---|---|---|
-| Hook | **5s** (credits bill in 5s blocks) | Avatar + headline tag (e.g. "⚠ OVER 60? READ THIS") |
+| Hook | **5s** (credits bill in 5s blocks) | Avatar + headline tag (e.g. "⚠ STIFF BACK IN THE MORNING?" or "25% OFF ENDS SOON") |
 | Body A: problem → product → offer | ~22s | Avatar cut with product shots + offer badge |
 | Body B: trust and urgency | ~12s | Guarantee or scarcity graphic, product shots, avatar |
 | CTA + end card | ~7–10s | Avatar → product shot + **TAP BELOW 👇** + offer recap |
@@ -77,30 +78,44 @@ A US Black Friday ad for a protein powder ("Muscle Defense" by ApexLabs), 56s.
 
 1. **Avatar talking head** (reference-ad style), the default.
 2. Non-avatar formats (cheaper, ~10–40% of avatar credits). Pilot candidates marked ★:
-   - ★ **Gift for mum and dad**: targets adult children 35–55
-   - ★ **"How much protein is in your breakfast?"** comparison cards (real nutrition figures only)
-   - ★ **Making the drink / unboxing** with satisfying sound and offer captions
-   - Day-in-the-life "still got it" montage with narration
-   - 3 easy ways to use it (recipes)
-   - "Signs you may benefit from more protein after 60" listicle (careful wording)
-   - Myth vs fact (sourced facts only, approved by strategist/compliance)
-   - What's inside (label facts only)
-   - Offer/urgency card
-   - Real customer UGC (real people only, incentives disclosed)
-   - **Avoid:** before/after bodies, hospitals/doctors/falls imagery
+   - ★ **Application demo**: close-ups of oil massaged into a knee, lower back, shoulders, hands; the warmth; absorbs, no residue
+   - ★ **Gift for mum and dad**: targets adult children 35–55 ("what I sent my dad for his back after gardening")
+   - ★ **Evening ritual / unboxing**: bottle, a few drops, slow massage, calm sound design, offer captions
+   - Day-in-the-life "keep doing what you love" montage (gardening, golf, walks, grandkids) with narration
+   - "Why no menthol?" sensory explainer: no burn, light natural scent, no greasy residue (sensory only, no efficacy comparison)
+   - "Plants behind it" story: terpenes from familiar plants (lavender, citrus peel, hops), made in Chicago, cannabis-free (sensory and origin facts only)
+   - Real-review montage: real customer quotes about **scent, texture, warmth, routine, satisfaction** (not pain cures), with permission
+   - Offer/urgency card: $59 → **$44**, free US shipping, 30-day guarantee
+   - **Avoid:** before/after, doctors/hospitals/injury imagery, pill bottles being thrown away, comparison charts vs OTC drugs
 
-## 7. Compliance rules (bake into every script)
+## 7. Compliance rules (bake into every script, caption and overlay)
 
-Not legal advice. The owner should have the first batch reviewed if they have a compliance contact.
+Owner's decision (2026-12-11): **stick to the safe-wording approach below.** Not legal advice.
 
-1. **No disease or treatment claims.** Don't say "treats/reverses/cures muscle atrophy or sarcopenia".
-   Use wording like "supports muscle strength as you age" or "Xg protein to help maintain muscle".
-2. **Avatar = presenter, never a fake customer.** No invented testimonials ("I'm 67 and this changed my life").
-   (FTC fake-reviews rule; platform policies.)
-3. Only state offers, prices, guarantees and numbers the owner has confirmed.
-4. Avoid fear-mongering about ageing. Keep the tone positive and empowering.
-5. **AI-generated scenes must not imply false facts** (e.g. "sold out" stamps or packed warehouses unless true).
-6. Generated clips must contain **no AI-rendered text**. All on-screen text is added in post (FFmpeg).
+Why: Formula No. 1 is a botanical oil **without** OTC external-analgesic drug status / Drug Facts panel. In the US, claiming it relieves pain or
+treats conditions can make it an unapproved drug (FDA) and an unsubstantiated health claim (FTC), and AppLovin/Meta can reject ads or ban the account.
+
+**Allowed framing (use these):**
+- "A botanical massage oil for sore, tired muscles after a busy day"
+- "Comforting warmth you can feel in minutes, without the menthol burn"
+- "Massage it into stiff, achy spots: back, knees, shoulders, hands"
+- "Light natural scent, absorbs fast, no greasy residue"
+- "Cannabis-free. No CBD, no THC. Made in Chicago."
+- "Rated 4.8 by 6,000+ customers" (owner confirms real and documented)
+- "Try it for 30 days or your money back" (note: return required)
+- Lifestyle outcomes framed softly: "for the days you want to keep up in the garden / on the course / with the grandkids"
+
+**Never say or show:**
+- "pain relief", "relieves/treats/cures pain", "works at the source", "anti-inflammatory", "heals"
+- Any condition or disease: arthritis, neuropathy, fibromyalgia, sciatica, injury
+- "no side effects", "safe with medications", "non-addictive" vs drugs, "replace your painkillers", opioid/NSAID comparisons
+- "FDA-approved ingredients" (GRAS ≠ FDA approval for pain), "clinically proven", "doctor recommended", research citations as proof
+- "94% reported relief" or other relief statistics; "miracle", "liquid gold"-style hype implying efficacy
+- Reviews claiming pain cures or quitting medication; any invented testimonial. **AI avatars are presenters, never customers.**
+- AI scenes implying false facts (sold-out stamps, etc.); AI-rendered text (all text added in post)
+
+Also: ad platforms review the **landing page** too. Several site claims (homepage, science page, FAQ) conflict with the list above;
+consider aligning the site, or the ads may be rejected even when the ad itself is clean.
 
 ## 8. How it's built (assembly)
 
@@ -162,23 +177,27 @@ and the chosen storage host. Each is a one-time approval card. Never paste keys 
 - [ ] **Higgsfield** paid plan + custom connector `https://mcp.higgsfield.ai/mcp` at https://claude.ai/customize/connectors
 - [x] **Private GitHub repo** `gct-dev89/video-ad-pipeline` created, Claude GitHub App installed, HANDOFF.md and BRIEF_TEMPLATE.md committed
 - [ ] **ElevenLabs** API key ready (Claude asks via the secure form)
-- [ ] **Product details** (section 13), **10–20 photos** + logo
+- [x] **Product details** (section 13)
+- [ ] **10–20 original product photos** + logo
 - [ ] Optional but valuable: **real customer reviews** / survey answers
 - [ ] **Storage**: S3/R2 or Google Drive (can wait until after the pilot)
 - [ ] Optional: **Foreplay** (or similar) connector for competitor research
 - [ ] Start a **new session** with the repo attached: "Read HANDOFF.md and build the pilot."
 
-## 13. Product details (TO BE FILLED IN BY OWNER)
+## 13. Product details
 
-- Brand name:
-- Product name:
-- Protein per serving / key ingredients:
-- Flavour(s):
-- Price:
-- Current offer (discount / free shipping / bundle / bonus):
-- Guarantee:
-- Landing page URL:
-- Anything you must or must not say:
+- Brand: **Botanical Synthesis** (owner's brand), https://botanicalsynthesis.com/
+- Product: **Formula No. 1**, fast-absorbing botanical massage oil (bottle)
+- Key story: proprietary "D-alpha Isoprenoids CH10™ Complex" of plant terpenes; no menthol burn; light natural scent; no greasy residue;
+  cannabis-free (no CBD/THC); formulated and made in Chicago
+- Sensory: warmth felt in ~15 minutes (describe as a sensation, not a treatment effect)
+- Use: massage into sore muscles / stiff joints (back, knees, shoulders, hands, legs); multiple times a day as desired
+- Price: **$59 list, currently discounted to $44**; 2- and 3-bottle bundles; subscription option; free US shipping; ships in 1–2 business days
+- Guarantee: **30-day money-back** (product must be returned; return shipping paid by customer)
+- Social proof: 4.8 rating, 6,000+ customers (owner confirms real and documented)
+- Audience: adults 55+ with everyday stiffness and achy muscles (gardening, golf, walking, grandkids); secondary: adult children buying for parents; active adults post-workout
+- Photos: owner will supply original high-res product photos
+- Claims: **safe-wording list only** (section 7)
 
 ## 14. Open questions
 
