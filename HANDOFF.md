@@ -127,7 +127,7 @@ consider aligning the site, or the ads may be rejected even when the ad itself i
 
 Each ad is a **recipe** (JSON) listing sections; the **voice is the backbone** and visuals cut to product shots every 2–3s while it plays.
 
-1. **Generate raw clips** in Higgsfield (talking parts, product shots) and narration in ElevenLabs.
+1. **Generate raw clips** in ElevenLabs (talking parts, product shots, narration).
 2. **Normalise** all clips: 1080×1920, 30fps, same codec, same audio loudness.
 3. **Word timings** from ElevenLabs or Whisper, matched to the known script text.
 4. **Recipe** chooses voice sections, cutaway visuals, tags, badges, music.
@@ -156,7 +156,7 @@ video-ad-pipeline/
 | 1 Brief | Strategist | Fills `BRIEF_TEMPLATE.md`: test variable, offer, angles, hooks (V/I), approved claims, last week's results |
 | 2 Start | Owner/strategist | "Create this week's ads from briefs/2026-Wxx.md" |
 | 3 Scripts | Claude → strategist approves | Script table by avatar/format/angle |
-| 4 Clips | Claude | Higgsfield clips + ElevenLabs narration |
+| 4 Clips | Claude | ElevenLabs video clips + narration |
 | 5 Samples | Claude → strategist approves | 2–3 finished ads |
 | 6 Render | Claude | Full batch + checks + contact sheets |
 | 7 Deliver | Claude | Upload to cloud storage, manifest |
@@ -175,7 +175,7 @@ video-ad-pipeline/
 
 ## 11. Network approvals likely needed
 
-`huggingface.co` (Whisper model), `api.elevenlabs.io` (+ API key via the secure credential form), Higgsfield's clip download host,
+`huggingface.co` (Whisper model), ElevenLabs' clip download host (connector uses OAuth, so no API key needed),
 and the chosen storage host. Each is a one-time approval card. Never paste keys into chat.
 
 ## 12. Setup checklist (owner)
@@ -208,8 +208,8 @@ and the chosen storage host. Each is a one-time approval card. Never paste keys 
 
 ## 14. Open questions
 
-- Higgsfield connector capabilities (see section 10, step 1); whether Seedance 2.5 is live on Higgsfield.
-- Real credits per clip, then pick a Higgsfield plan (~6–12k credits/month likely; plan credits expire monthly).
+- ElevenLabs connector capabilities (see section 10, step 1): models, start images, downloads, limits.
+- Real credits per clip, then check whether the current ElevenLabs plan covers ~50 ads/week or needs upgrading.
 - Option B (Seedance 2.5 hooks) vs Option C (cheap lip-sync) after the quality comparison.
 - Storage choice; approval via chat or repo.
 - AppLovin campaign type for a web-checkout physical product (confirm with account rep).
