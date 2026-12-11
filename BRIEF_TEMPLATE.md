@@ -20,14 +20,14 @@ Pick ONE main variable so the results are readable:
 - [ ] Angles (different reasons to buy)
 - [ ] Avatars (same script, different presenters)
 - [ ] Offer framing (e.g. $ off vs bundle vs subscription)
-- Hypothesis: _e.g. "Fear-of-falling hooks beat energy hooks for women 65+"_
+- Hypothesis: _e.g. "Morning-stiffness hooks beat gardening hooks for women 65+"_
 
 ## 3. Offer and destination
 
 - Offer this week:
 - Offer end date / urgency (only if true):
 - Landing page URL:
-- CTA wording: _e.g. "Tap below to get 30% off"_
+- CTA wording: _e.g. "Tap below to get it for $44"_
 
 ## 4. Audience
 
