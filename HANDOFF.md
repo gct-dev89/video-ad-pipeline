@@ -23,16 +23,17 @@ Product changed on 2026-12-11 from a protein drink. Ignore any leftover protein 
 |---|---|
 | Orchestration | Python + **FFmpeg**, driven from chat. No n8n/Make/Airtable/Creatomate |
 | Scripts & strategy | Written by Claude (no Anthropic API key needed), from the strategist's weekly brief |
-| Video generation | **Higgsfield via Claude connector** (`https://mcp.higgsfield.ai/mcp`, paid plan, plan credits) |
-| ↳ Avatar portraits & scene stills | **Seedream 5.0 Pro** (~2.5 credits/image). The 5 avatar faces are made once and reused as start images |
-| ↳ Talking presenter | **Seedance 2.5** (voice + lip sync in one pass, ~35 credits/5s @720p) for hooks; cheaper lip-sync (Speak 2.0 ~14/5s or Kling route ~9/5s) for shared bodies. Compare in pilot |
-| ↳ Product / lifestyle footage | **Seedance Pro** (silent, ~8 credits/5s @720p). Avoid Seedance 2.5 for bulk b-roll |
-| Voice & narration | **ElevenLabs** (owner subscribes): narration for non-avatar formats, optional voice for lip-sync route, and word timestamps for captions |
+| Video generation | **ElevenLabs Image & Video (primary, owner already subscribes)** via the hosted ElevenLabs connector `https://api.elevenlabs.io/v1/mcp` (OAuth, add as custom connector). Also available via API (`POST /v1/flows/video`). One subscription for images, video, voice, lip-sync and captions. **Higgsfield = fallback** if ElevenLabs' models, limits or credit costs don't work out |
+| ↳ Avatar portraits & scene stills | ElevenLabs image models (e.g. Nano Banana Pro, Flux); the 5 avatar faces are made once and reused as start images. **Never base an avatar on a real person or UGC creator's likeness** |
+| ↳ Talking presenter | **Seedance 2.5 / 2.0** (video + voice in one pass) on ElevenLabs, **or** ElevenLabs voice + lip-sync (OmniHuman 1.5 / Veed / Sync / Creatify Aurora) on an avatar clip. Compare in pilot |
+| ↳ Product / lifestyle footage | Seedance / Kling / Veo image-to-video on ElevenLabs, using the owner's **product photos as start images** so the bottle stays accurate |
+| Voice & narration | **ElevenLabs** voices: narration, lip-sync route audio, and word timestamps for captions |
 | Caption timing | ElevenLabs timestamps where its audio is used; **Whisper** (needs `huggingface.co` allowed) for Seedance-voiced clips |
 | Code & recipes | Private **GitHub repo** |
 | Clip library & finished ads | **Cloud storage** (S3 or Cloudflare R2 preferred, or Google Drive). Still to set up |
 | Competitor research | **Foreplay connector** (`public.api.foreplay.co/mcp`) or Apify scraper, to be set up. Optional weekly scheduled report |
-| Rates above | From Higgsfield's pricing page and third-party guides, **unverified**. Measure in pilot |
+| Assets | Owner's **Google Drive** `UGC` folder (owned by miglebar) is connected. **Owner decision 2026-12-11: do NOT use the real UGC videos**; all video is AI-generated. Product photos (≤10 MB) can be used as AI start images. Connector download limit is 10 MB/file |
+| Costs | Higgsfield figures in section 5 are estimates for comparison only. **Measure ElevenLabs credits per clip in the pilot** and check the plan's video limits (a third-party review says Starter caps at ~211 s of video) |
 
 ## 3. Reference ad: breakdown of the example the owner likes
 
@@ -164,7 +165,7 @@ video-ad-pipeline/
 
 ## 10. Pilot (first session)
 
-1. **First, check the Higgsfield connector**: which models it exposes (Seedream 5.0 Pro, Seedance Pro, Seedance 2.5?), whether it accepts uploaded start images, and how clips are returned. If it's limited, report alternatives before building.
+1. **First, check the ElevenLabs connector**: which image/video/lip-sync models it exposes, whether it accepts start images (product photos, avatar portraits), how clips are returned and downloaded, credits per clip, and the plan's video limits. If it's limited, fall back to Higgsfield and tell the owner.
 2. Build the toolkit and style; render 1 ad end to end with test clips.
 3. Create avatar portraits in Seedream; owner picks 5.
 4. Make ~10 product scenes from the owner's photos.
@@ -179,11 +180,12 @@ and the chosen storage host. Each is a one-time approval card. Never paste keys 
 
 ## 12. Setup checklist (owner)
 
-- [ ] **Higgsfield** paid plan + custom connector `https://mcp.higgsfield.ai/mcp` at https://claude.ai/customize/connectors
+- [ ] **ElevenLabs** custom connector `https://api.elevenlabs.io/v1/mcp` at https://claude.ai/customize/connectors (sign in with the ElevenLabs account)
+- [ ] Only if ElevenLabs falls short: Higgsfield paid plan + connector `https://mcp.higgsfield.ai/mcp`
+- [x] Google Drive connector
 - [x] **Private GitHub repo** `gct-dev89/video-ad-pipeline` created, Claude GitHub App installed, HANDOFF.md and BRIEF_TEMPLATE.md committed
-- [ ] **ElevenLabs** API key ready (Claude asks via the secure form)
 - [x] **Product details** (section 13)
-- [ ] **10–20 original product photos** + logo
+- [x] **Product photos** found in Drive (`UGC/Heather/Photos`, `UGC/AI Generated`); logo still to confirm
 - [ ] Optional but valuable: **real customer reviews** / survey answers
 - [ ] **Storage**: S3/R2 or Google Drive (can wait until after the pilot)
 - [ ] Optional: **Foreplay** (or similar) connector for competitor research

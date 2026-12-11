@@ -13,11 +13,8 @@
 - Done: plan, compliance rules, brief template, this repo, Claude GitHub App, network environment `video-ad-pipeline`
   (allows botanicalsynthesis.com, huggingface.co).
 - Done: **Google Drive connector connected** (2026-12-11).
-- **Next step: import assets from the owner's Google Drive folder** (product photos, UGC creator videos, logo):
-  1. Ask the owner for the folder name if not given.
-  2. List and review its contents; check whether the connector can download large videos into this workspace.
-     Fallback: owner sets the folder to "anyone with the link can view" and shares the link; request network approval for Google's download hosts.
-  3. Organise into `brand/photos/`, `brand/logo/`, `assets/ugc/` (large videos go to cloud storage, **not git**; keep a manifest
-     `assets/MANIFEST.md` listing each file, what it shows, quality notes, and for UGC: creator, whether usage rights for paid ads and editing are confirmed).
-  4. Remind the owner to confirm UGC creator usage rights (paid ads, editing, duration) before any UGC is used. Never AI-alter a real creator's face or words.
-- Then: Higgsfield paid plan + connector (`https://mcp.higgsfield.ai/mcp`), then the **pilot** (HANDOFF.md section 10).
+- Done: Drive `UGC` folder catalogued (photos, UGC videos, AI images, ~4 GB). **Owner decided NOT to use the real UGC videos: all video is AI-generated.**
+  Product photos can be used as AI start images (connector downloads only files ≤10 MB).
+- **Next step: connect ElevenLabs** (custom connector `https://api.elevenlabs.io/v1/mcp`), then verify its image/video/lip-sync models,
+  start-image support, clip download, credit costs and plan limits (HANDOFF.md section 10 step 1). Higgsfield is the fallback.
+- Then: the **pilot** (HANDOFF.md section 10). Never create avatars resembling real people or the UGC creators.
