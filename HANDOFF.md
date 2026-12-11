@@ -25,6 +25,7 @@ Product changed on 2026-12-11 from a protein drink. Ignore any leftover protein 
 | Scripts & strategy | Written by Claude (no Anthropic API key needed), from the strategist's weekly brief |
 | Video generation | **ElevenLabs Image & Video (primary, owner already subscribes)** via the hosted ElevenLabs connector `https://api.elevenlabs.io/v1/mcp` (OAuth, add as custom connector). Also available via API (`POST /v1/flows/video`). One subscription for images, video, voice, lip-sync and captions. **Higgsfield = fallback** if ElevenLabs' models, limits or credit costs don't work out |
 | ↳ Avatar portraits & scene stills | ElevenLabs image models (e.g. Nano Banana Pro, Flux); the 5 avatar faces are made once and reused as start images. **Never base an avatar on a real person or UGC creator's likeness** |
+| ↳ Lip sync | Kling 2.5 Turbo has **no lip sync** (test ad drifted badly). Default: voiceover over non-speaking avatars. For on-camera lines: Sync 3 on an existing clip (~810 credits est. for a 5s clip) or OmniHuman 1.5 from a still (~975 est. for one short line). |
 | ↳ Talking presenter | **Seedance 2.5 / 2.0** (video + voice in one pass) on ElevenLabs, **or** ElevenLabs voice + lip-sync (OmniHuman 1.5 / Veed / Sync / Creatify Aurora) on an avatar clip. Compare in pilot |
 | ↳ Product / lifestyle footage | Seedance / Kling / Veo image-to-video on ElevenLabs, using the owner's **product photos as start images** so the bottle stays accurate |
 | Voice & narration | **ElevenLabs** voices: narration, lip-sync route audio, and word timestamps for captions |
@@ -32,7 +33,7 @@ Product changed on 2026-12-11 from a protein drink. Ignore any leftover protein 
 | Code & recipes | Private **GitHub repo** |
 | Clip library & finished ads | **Cloud storage** (S3 or Cloudflare R2 preferred, or Google Drive). Still to set up |
 | Competitor research | **Foreplay connector** (`public.api.foreplay.co/mcp`) or Apify scraper, to be set up. Optional weekly scheduled report |
-| Assets | Owner's **Google Drive** `UGC` folder (owned by miglebar) is connected. **Owner decision 2026-12-11: do NOT use the real UGC videos**; all video is AI-generated. Product photos (≤10 MB) can be used as AI start images. Connector download limit is 10 MB/file |
+| Assets | Owner's **Google Drive** `UGC` folder (owned by miglebar). **Owner decisions 2026-12-11:** avatars/story are AI-generated, but **every product shot comes from the real b-roll videos** in the UGC folder (any b-roll video in the footage inventory; not hooks, body takes, testimonials, edited exports or stills). Never AI-generate the product (it came out oversized with a garbled label). Avatars never hold or show the product: the ad cuts from avatar clips to b-roll. Skip the `video-output-*` exports (burned-in results claim). Large files download via `drive.usercontent.google.com` while link-shared (connector limit is 10 MB/file) |
 | Costs | Higgsfield figures in section 5 are estimates for comparison only. **Measure ElevenLabs credits per clip in the pilot** and check the plan's video limits (a third-party review says Starter caps at ~211 s of video) |
 
 ## 3. Reference ad: breakdown of the example the owner likes
@@ -118,6 +119,7 @@ treats conditions can make it an unapproved drug (FDA) and an unsubstantiated he
   research citations as proof, "94% reported relief"-style statistics, "miracle"
 - Reviews claiming cures or quitting medication; any invented or AI-voiced testimonial. **AI avatars are presenters, never customers.**
 - AI scenes implying false facts (sold-out stamps, etc.); AI-rendered text (all text added in post)
+- **No on-screen "Dramatization" / "AI-generated" watermark** on any video (owner's decision 2026-12-11). Whether to tick a platform's AI-disclosure setting at upload is the owner's call.
 - Grey zone, use sparingly and expect some rejections: the bare phrase "pain relief" as a product claim
 
 Also: ad platforms review the **landing page** too. Several site claims (homepage, science page, FAQ) conflict with the list above;
